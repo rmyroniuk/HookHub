@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: #fafafa;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #020617;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--background);
+}
+
+body {
+  background: var(--background);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
